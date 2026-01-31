@@ -155,4 +155,4 @@ python main.py
 ---
 
 ## 👤 Author
-Karthik Vattigunta
+Venkata Karthik Vattigunta
